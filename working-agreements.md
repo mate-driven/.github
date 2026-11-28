@@ -18,9 +18,9 @@ When in doubt, treat a decision as the next tier up.
 
 ## How we work together
 
-- **Pairs and vertical slices.** We work in pairs, and each pair builds a feature end to end. Pairs rotate every cycle, and reviews come from another pair.
-- **Cycles of two weeks**, anchored to a shared weekend session on Discord voice. A cycle closes with a demo and a retro.
-- **Fixed time, variable scope.** If a feature doesn't fit in the cycle, we cut scope, not the cycle.
+- **Pairs and vertical slices.** We work in pairs, and each pair builds a feature end to end. Pairs rotate every sprint, and reviews come from another pair.
+- **Sprints of two weeks**, anchored to a shared weekend session on Discord voice. A sprint closes with a demo and a retro.
+- **Fixed time, variable scope.** If a feature doesn't fit in the sprint, we cut scope, not the sprint.
 
 ## How code reaches `main`
 
