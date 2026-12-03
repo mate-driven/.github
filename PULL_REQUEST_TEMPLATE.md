@@ -16,10 +16,12 @@ One bolded block per change, with the files it touches in parentheses and one id
 ---
 
 <!--
-Close in prose, not a checklist: how you verified it (tests, what you checked by hand) and what is left for another pull request. End with the issue it closes, for example "Closes #12".
+Close in prose, not a checklist: how you verified it (tests, what you checked by hand) and what is left for another pull request.
 -->
 
 
+
+Closes #
 
 <!--
 A full example:
@@ -34,5 +36,7 @@ Notes could be shared with a group, but nothing told the person what was about t
 
 ---
 
-The tests pass, with four new cases for the summary. I shared two notes from one account and checked they show up for another one, and that closing the dialog shares nothing. Sharing whole folders follows in its own pull request. Closes #12.
+The tests pass, with four new cases for the summary. I shared two notes from one account and checked they show up for another one, and that closing the dialog shares nothing. Sharing whole folders follows in its own pull request.
+
+Closes #12
 -->
